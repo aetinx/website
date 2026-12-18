@@ -33,7 +33,7 @@ const projects: Record<string, Project> = {
       },
       {
         url: "logo.png",
-        alt: "Logo designed for Yasoku Publishing."
+        alt: "Logo designed for Yasoku Publishing.",
       },
       /* {
         url: "old-style.png",
@@ -55,14 +55,14 @@ const projects: Record<string, Project> = {
         url: "product-card.png",
         alt: "Product card for the Yasoku Publishing online storefront.",
       }, */
-      {
+      /* {
         url: "storefront-homepage.png",
         alt: "UI design for the homepage of Yasoku Publishing’s online storefront.",
       },
       {
         url: "storefront-product.png",
         alt: "UI design for a product page on Yasoku Publishing’s online storefront.",
-      },
+      }, */
       /* {
         url: "mtn-dew.png",
         alt: "Custom logos for Mountain Dew themed Yasoku Publishing logo variants.",
@@ -73,10 +73,46 @@ const projects: Record<string, Project> = {
       }, */
       {
         url: "kg.png",
-        alt: "Yasoku Publishing billboard featured being knocked over by cars in the video game Kaido Genkai."
-      }
+        alt: "Yasoku Publishing billboard featured being knocked over by cars in the video game Kaido Genkai.",
+      },
+      /* {
+        url: "kg2.png",
+        alt: "Screenshot of a Yasoku Publishing billboard featured in the video game Kaido Genkai."
+      } */
     ],
     tags: ["iconography", "lettering", "logomark", "visual identity", "web"],
+    ongoing: true,
+  },
+  flags: {
+    desc: "An extensive set of over 550 flags of nations, micronations, languages, ideologies, and more.",
+    name: "Flags of the World",
+    thumbnails: [
+      {
+        url: "0.png",
+        alt: "Display of flag icons designed by Adrian Keim (@aetinx).",
+      },
+      {
+        url: "microlang.png",
+        alt: "Display of flag icons for microlanguages.",
+      },
+      {
+        url: "maritime.png",
+        alt: "Display of maritime flag icons.",
+      },
+      {
+        url: "rare.png",
+        alt: "Display of flag icons for uncommon flags.",
+      },
+      {
+        url: "syria.png",
+        alt: "Display of multiple flag icons for Syria.",
+      },
+      {
+        url: "1.png",
+        alt: "Display of flag icons designed by Adrian Keim (@aetinx).",
+      },
+    ],
+    tags: ["graphics", "iconography"],
     ongoing: true,
   },
   actions: {
@@ -85,11 +121,11 @@ const projects: Record<string, Project> = {
     thumbnails: [
       {
         url: "screenshot.png",
-        alt: ""
-      }
+        alt: "",
+      },
     ],
     tags: ["product", "software"],
-    ongoing: true
+    ongoing: true,
   },
   symbols: {
     desc: "A collection of icon sets, featuring hundreds upon hundreds of symbols.",
@@ -114,7 +150,7 @@ const projects: Record<string, Project> = {
       {
         url: "legacy-1.png",
         alt: "Preview of symbols from a legacy icon set.",
-      }
+      },
     ],
     tags: ["graphics", "iconography", "web"],
     ongoing: true,
@@ -125,15 +161,15 @@ const projects: Record<string, Project> = {
     thumbnails: [
       {
         url: "helium-noaps.png",
-        alt: "3D render of #44 Helium Browser livery on a O'Reilly Series Chevrolet Camaro."
+        alt: "3D render of #44 Helium Browser livery on a O'Reilly Series Chevrolet Camaro.",
       },
       {
         url: "helium-noaps-1.png",
-        alt: "3D render of #44 Helium Browser livery on a O'Reilly Series Chevrolet Camaro."
+        alt: "3D render of #44 Helium Browser livery on a O'Reilly Series Chevrolet Camaro.",
       },
       {
         url: "mtn-dew-yasoku-cot.png",
-        alt: "3D render of a NASCAR Car of Tomorrow Chevrolet Impala SS with a Dale Earnhardt Jr. inspired #37 Yasoku Publishing livery sponsored by Yasoku Publishing."
+        alt: "3D render of a NASCAR Car of Tomorrow Chevrolet Impala SS with a Dale Earnhardt Jr. inspired #37 Yasoku Publishing livery sponsored by Yasoku Publishing.",
       },
       /* {
         url: "37h4th38ndjhjsfmnazUntitled.png",
@@ -141,10 +177,10 @@ const projects: Record<string, Project> = {
       }, */
       {
         url: "43f5d2343vert57hxzUntitled.png",
-        alt: "3D render of a NASCAR Car of Tomorrow Chevrolet Impala SS with a Dale Earnhardt Jr. inspired livery sponsored by Yasoku Publishing."
-      }
+        alt: "3D render of a NASCAR Car of Tomorrow Chevrolet Impala SS with a Dale Earnhardt Jr. inspired livery sponsored by Yasoku Publishing.",
+      },
     ],
-    tags: ["3d", "graphics", "liveries"]
+    tags: ["3d", "graphics", "liveries"],
   },
   liveries: {
     desc: "Custom paint schemes created for the cult-classic racing simulator NASCAR Racing 2003 Season.",
@@ -205,7 +241,7 @@ const projects: Record<string, Project> = {
     ],
     tags: ["lettering", "logomark", "product", "software", "visual identity", "web"],
     ongoing: true,
-    concept: true
+    concept: true,
   },
   "weeby-stitches": {
     desc: "Online indie storefront for anime-inspired apparel and accessories.",
@@ -221,38 +257,6 @@ const projects: Record<string, Project> = {
       },
     ],
     tags: ["lettering", "logomark", "graphics"],
-  },
-  flags: {
-    desc: "An extensive set of over 550 flags of nations, micronations, languages, ideologies, and more.",
-    name: "Flags of the World",
-    thumbnails: [
-      {
-        url: "0.png",
-        alt: "Display of flag icons designed by Adrian Keim (@aetinx).",
-      },
-      {
-        url: "microlang.png",
-        alt: "Display of flag icons for microlanguages.",
-      },
-      {
-        url: "maritime.png",
-        alt: "Display of maritime flag icons.",
-      },
-      {
-        url: "rare.png",
-        alt: "Display of flag icons for uncommon flags.",
-      },
-      {
-        url: "syria.png",
-        alt: "Display of multiple flag icons for Syria.",
-      },
-      {
-        url: "1.png",
-        alt: "Display of flag icons designed by Adrian Keim (@aetinx).",
-      },
-    ],
-    tags: ["graphics", "iconography"],
-    ongoing: true,
   },
 }
 

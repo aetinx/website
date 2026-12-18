@@ -15,11 +15,11 @@ import LinkedIn from "../assets/symbols/belmont/brand-linkedin.svg?raw"
   <head>
     <Meta
       metadata={{
-        title: "Resume"
+        title: "Resume",
       }}
       ogdata={{
         title: "Resume",
-        description: "This is my wonderful resume, generated using Astro and Tailwind instead of a word processor."
+        description: "This is my wonderful resume, generated using Astro and Tailwind instead of a word processor.",
       }}
     />
   </head>
@@ -77,14 +77,18 @@ import LinkedIn from "../assets/symbols/belmont/brand-linkedin.svg?raw"
                 <div>
                   <span class="font-semibold">Design Intern</span>, <span>Yasoku Publishing</span>
                 </div>
-                <time class="text-metal-500 shrink-0">2026 &ndash; Now</time>
+                <!-- <time class="text-metal-500 shrink-0">2026 &ndash; Now</time> -->
               </div>
               <div class="mt-1 text-metal-700">
                 <p>
-                  <ul class="list-disc pl-[1.25em] text-pretty">
+                  <!-- <ul class="list-disc pl-[1.25em] text-pretty">
                     <li>Created a refreshed visual identity for Yasoku Publishing, an independent artist-focused publishing company.</li>
-                    <li>Designing and implementing a new front-end experience for the existing WooCommerce&#8288;-&#8288;powered storefront to match the new visual identity.</li>
-                  </ul>
+                     <li>
+                      Designing and implementing a new front-end experience for the existing WooCommerce&#8288;-&#8288;powered storefront to
+                      match the new visual identity.
+                    </li>
+                  </ul> -->
+                  Created a new visual identity for Yasoku Publishing, including a new logo, a custom-lettered wordmark inspired by their previous brand, and a refined color palette and type selection.
                 </p>
               </div>
             </article>
@@ -100,19 +104,25 @@ import LinkedIn from "../assets/symbols/belmont/brand-linkedin.svg?raw"
           <section>
             <h3 class="font-semibold inline">Software:</h3>
             <ul class="inline ml-1">
-              {about.stack.map((x, i) => <li class="inline">{`${x.name}${i < about.stack.length - 1 ? ", " : ""}`}</li>)}
+              {about.stack.map((x, i) => (
+                <li class="inline">{`${x.name}${i < about.stack.length - 1 ? ", " : ""}`}</li>
+              ))}
             </ul>
           </section>
           <section>
-            <h3 class="font-semibold inline">Technical:</h3>
+            <h3 class="font-semibold inline">Capabilities:</h3>
             <ul class="inline ml-1">
-              {about.skills.map((x, i) => <li class="inline">{`${x}${i < about.skills.length - 1 ? ", " : ""}`}</li>)}
+              {about.skills.map((x, i) => (
+                <li class="inline">{`${x}${i < about.skills.length - 1 ? ", " : ""}`}</li>
+              ))}
             </ul>
           </section>
           <section>
             <h3 class="font-semibold inline">Technologies:</h3>
             <ul class="inline ml-1">
-              {about.langs.map((x, i) => <li class="inline">{`${x.name}${i < about.langs.length - 1 ? ", " : ""}`}</li>)}
+              {about.langs.map((x, i) => (
+                <li class="inline">{`${x.name}${i < about.langs.length - 1 ? ", " : ""}`}</li>
+              ))}
             </ul>
           </section>
         </section>
@@ -120,60 +130,56 @@ import LinkedIn from "../assets/symbols/belmont/brand-linkedin.svg?raw"
       <section>
         <h2>Certifications</h2>
         <ul class="flex flex-col gap-3">
-          {
-            about.certs.map(x => (
-              <li>
-                <article class="flex justify-between gap-2">
-                  <div class="flex flex-col gap-0.5">
-                    <div>{x.name}</div>
-                    <span class="text-metal-500">{x.issuer}</span>
-                  </div>
-                  <time class="text-metal-500 shrink-0">{x.time}</time>
-                </article>
-              </li>
-            ))
-          }
+          {about.certs.map(x => (
+            <li>
+              <article class="flex justify-between gap-2">
+                <div class="flex flex-col gap-0.5">
+                  <div>{x.name}</div>
+                  <span class="text-metal-500">{x.issuer}</span>
+                </div>
+                <time class="text-metal-500 shrink-0">{x.time}</time>
+              </article>
+            </li>
+          ))}
         </ul>
       </section>
       <section>
         <h2>Recognition</h2>
         <ul class="flex flex-col gap-3">
-          {
-            about.recognition.map(x => (
-              <li>
-                <article class="flex justify-between gap-2">
-                  <div class="flex flex-col gap-0.5">
-                    <div>{x.issuer}</div>
-                    <span class="text-metal-500">{x.title}</span>
-                  </div>
-                  <time class="text-metal-500 shrink-0">{x.year}</time>
-                </article>
-              </li>
-            ))
-          }
+          {about.recognition.map(x => (
+            <li>
+              <article class="flex justify-between gap-2">
+                <div class="flex flex-col gap-0.5">
+                  <div>{x.issuer}</div>
+                  <span class="text-metal-500">{x.title}</span>
+                </div>
+                {/* <time class="text-metal-500 shrink-0">{x.year}</time> */}
+              </article>
+            </li>
+          ))}
         </ul>
       </section>
       <section>
         <h2>Education</h2>
         <ul class="flex flex-col gap-3">
-          {
-            about.education.map(x => (
-              <li>
-                <article class="flex justify-between gap-2">
-                  <div class="flex flex-col gap-0.5">
-                    <div>{x.study}</div>
-                    <span class="text-metal-500">{x.school}</span>
-                  </div>
-                  <time class="text-metal-500 shrink-0">
-                    {x.years.from === x.years.to ? x.years.from : `${x.years.from} – ${x.years.to}`}
-                  </time>
-                </article>
-              </li>
-            ))
-          }
+          {about.education.map(x => (
+            <li>
+              <article class="flex justify-between gap-2">
+                <div class="flex flex-col gap-0.5">
+                  <div>{x.study}</div>
+                  <span class="text-metal-500">{x.school}</span>
+                </div>
+                <time class="text-metal-500 shrink-0">
+                  {x.years.from === x.years.to ? x.years.from : `${x.years.from} – ${x.years.to}`}
+                </time>
+              </article>
+            </li>
+          ))}
         </ul>
       </section>
     </section>
-    <p class="text-metal-600 mt-8 leading-tight text-[8.5pt]"><i>Academic credentials listed have been earned under a different legal name available by request.</i></p>
+    <p class="text-metal-600 mt-8 leading-tight text-[8.5pt]">
+      <i>Academic credentials listed have been earned under a different legal name available by request.</i>
+    </p>
   </body>
 </html>

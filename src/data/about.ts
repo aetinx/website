@@ -160,13 +160,13 @@ const profile: Profile = {
     { name: "TypeScript" },
     { name: "Astro" },
     { name: "Tailwind" },
-    { name: "Sass" },
+    /* { name: "Sass" }, */
     { name: "Electron" },
-    { name: "Next.js" },
+    /* { name: "Next.js" }, */
     { name: "Eleventy" },
     { name: "Nunjucks" },
-    { name: "Git" },
-    { name: "DHTML" },
+    /* { name: "Git" },
+    { name: "DHTML" }, */
     { name: "Web Components" },
     { name: "Figma Plugin API" },
     { name: "Kotlin" },
@@ -216,10 +216,6 @@ const profile: Profile = {
     {
       name: "Tom Heliere",
       url: "https://tomthings.fr/",
-    },
-    {
-      name: "Liam Fennell",
-      url: "https://fennell.cv",
     },
     {
       name: "Henor Kelmendi",
